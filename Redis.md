@@ -172,6 +172,14 @@ public class RedisConfig {
 
 4. Redis에 세션 키가 들어왔는지 확인
 	* spring boot에서는 session expired 디폴트 30분
+```
+127.0.0.1:6379> keys*
+(error) ERR unknown command `keys*`, with args beginning with: 
+127.0.0.1:6379> keys *
+1) "spring:session:sessions:expires:ec6c67fa-4554-4591-8c7e-5573dd8caca9"
+2) "spring:session:expirations:1586274060000"
+3) "spring:session:sessions:ec6c67fa-4554-4591-8c7e-5573dd8caca9"
+```
 
 5. docker로 따로 redis를 띄어 관리(해도 되고 안해도 되고)
 
