@@ -13,7 +13,7 @@
     * Service : Mock 테스트 진행
     * Entity, Value : Jupiter, assertJ로 진행
 
-* FE (https://github.com/billionaire-boys/stardium/wiki)
+* FE
     * 전체 UI/UX 설계
     * 서버 사이드 랜더링으로 진행
     * Daum Post Api, Kakao Map Api를 이용해 지도 및 주소 기능 구현
